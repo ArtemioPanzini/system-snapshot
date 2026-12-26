@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "system-snapshot",
+  "version": "0.3.0",
+  "description": "Снимает артефакт о системе: один HTML-файл, который объясняет устройство с нуля, а разломы, пробелы и границы разбора держит на обороте.",
+  "author": {
+    "name": "ArtemioPanzini"
+  },
+  "skills": [
+    "./"
+  ],
+  "keywords": [
+    "артефакт",
+    "разбор",
+    "документация",
+    "диаграммы",
+    "аудит"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/ArtemioPanzini/system-snapshot",
+  "repository": "https://github.com/ArtemioPanzini/system-snapshot"
+}
